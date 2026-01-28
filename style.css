@@ -1,0 +1,555 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Fugaz+One&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+    background-color: black;
+}
+
+.button button {
+  font-family: sans-serif;
+  padding: 10px 20px;
+  background-color: red;
+  color: white;
+  border: 2px solid white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.button button a {
+  text-decoration: none;
+  color: white;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/images/netflix-background-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.black-overlay {
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.8;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  position: relative;
+  padding: 15px 5px;
+  margin: 0px 70px;
+  top: 0px;
+  width: 100vw;
+  gap: 860px;
+  justify-content: center;
+}
+
+.hero-section {
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  position: relative;
+  margin-top: 30px;
+  width: 60vw;
+  padding-bottom: 20px;
+}
+
+.hero-section span {
+  font-size: 20px;
+}
+
+.hero-section h1 {
+  text-align: center;
+  font-size: 62px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+}
+
+.hero-section p {
+  font-size: 15px;
+}
+
+.get-started {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  margin-top: -10px;
+}
+
+.get-started input {
+  padding: 15px 20px;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.154);
+  border: 1px solid gray;
+  font-size: 15px;
+  width: 320px;
+  z-index: 1;
+  color: white;
+}
+
+.get-started input::placeholder {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.154);
+}
+
+.get-started button {
+  font-family: sans-serif;
+  background-color: red;
+  color: white;
+  border-style: none;
+  padding: 10px 20px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  width: 180px;
+}
+
+.get-started button:hover {
+  background-color: rgba(255, 0, 0, 0.746);
+}
+
+.get-started button a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+.button-hero svg path {
+  stroke: white;
+}
+
+.curve-line {
+  position: absolute;
+  bottom: -75px; /* stick to bottom of .main */
+  left: 0;
+  width: 100%; /* stretch full width */
+  margin-top: 50px;
+}
+
+.trends {
+  width: 100vw;
+  height: auto;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  top: -50px;
+  padding-bottom: 50px;
+}
+
+.trends h3 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 25px;
+  left: -460px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.card {
+  width: 12vw;
+  height: 240px;
+  border-radius: 15px;
+}
+
+.card:hover {
+  scale: 1.1;
+  transition-duration: 320ms;
+}
+
+.card-1 {
+  background-image: url("assets/images/gotham-card.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.card-2 {
+  background-image: url("assets/images/punisher-card.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.card-3 {
+  background-image: url("assets/images/peakyBlinders-card.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.card-4 {
+  background-image: url("assets/images/stranger-card.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.card-5 {
+  background-image: url("assets/images/Vikings-card.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+.movie-cards {
+  position: relative;
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card span {
+  color: black;
+  position: relative;
+  bottom: -130px;
+  left: -21px;
+  font-family: "Fugaz One", sans-serif;
+  font-size: 85px;
+  -webkit-text-stroke: 2px white;
+}
+
+.card-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-button button {
+  background-color: rgb(26, 26, 26);
+  height: 120px;
+  width: 24px;
+  border-radius: 7px;
+  border-style: none;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+.card-button button:hover {
+  background-color: rgb(49, 49, 49);
+}
+.card-button svg path {
+  stroke: white;
+}
+.join-us {
+  width: 100vw;
+  height: auto;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 40px 0px;
+  position: relative;
+  top: -50px;
+}
+
+.join-us h3 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.main-header {
+  position: relative;
+  left: -490px;
+  margin-top: 20px;
+}
+.widgets {
+  width: 80vw;
+  background-color: black;
+  position: relative;
+  display: flex;
+  gap: 10px;
+}
+
+.widget p {
+  color: rgba(255, 255, 255, 0.646);
+}
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  width: 20vw;
+  height: 250px;
+  color: white;
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #192042, #2b0011);
+  padding: 15px 20px;
+  position: relative;
+}
+
+.icon {
+  position: relative;
+  left: 200px;
+  margin-top: 70px;
+}
+
+.profile-icon {
+  position: relative;
+  bottom: 75px;
+  right: 20px;
+}
+.telescope-icon {
+  position: relative;
+  bottom: 25px;
+  right: 30px;
+}
+.download-icon {
+  position: relative;
+  bottom: 40px;
+  right: 20px;
+}
+
+.TV-icon {
+  position: relative;
+  bottom: 25px;
+  right: 28px;
+}
+
+.widget h3,
+p {
+  font-family: sans-serif;
+  font-weight: 100;
+}
+
+.faq {
+  width: 100vw;
+  height: auto;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  color: white;
+  position: relative;
+  top: -50px;
+  padding: 20px 0px;
+}
+
+.faq-header {
+  font-family: sans-serif;
+  position: relative;
+  left: -475px;
+}
+
+.faq h3 {
+  font-family: sans-serif;
+  font-size: 23px;
+  font-weight: 100;
+}
+
+.question {
+  display: flex;
+  width: 80vw;
+  justify-content: space-between;
+  background-color: #2d2d2d;
+  color: white;
+  padding: 18px 20px;
+  align-items: center;
+}
+.question svg path {
+  stroke: white;
+  fill: gray;
+}
+
+.getStarted-footer {
+  padding: 20px 0px;
+  margin-top: 20px;
+}
+
+.button-footer button {
+  font-family: sans-serif;
+  background-color: red;
+  color: white;
+  border-style: none;
+  padding: 10px 20px;
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+  width: 240px;
+  padding: 15px 0px;
+  align-items: center;
+}
+.getStarted-footer {
+    
+  display: flex;
+  justify-content: center;
+  
+  gap: 5px;
+  align-items: center;
+  margin-top: -10px;
+}
+
+.getStarted-footer svg path {
+  stroke: white;
+}
+
+.getStarted-footer button:hover {
+  background-color: rgba(255, 0, 0, 0.746);
+}
+
+.getStarted-footer button a {
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+}
+
+.getStarted-footer input {
+  padding: 20px 25px;
+  border-radius: 3px;
+  background-color: rgb(31, 30, 30);
+  border: 1px solid gray;
+  font-size: 15px;
+  width: 550px;
+  z-index: 1;
+  color: white;
+}
+
+.getStarted-footer input::placeholder {
+  color: white;
+  background-color: rgba(41, 41, 41, 0.154);
+}
+
+.pfooter{
+    margin-top: 55px;
+}
+
+footer {
+    width: 100vw;
+  height: auto;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  position: relative;
+  top: -50px;
+align-items: center;
+position: relative;
+}
+
+.footer-h a {
+    color: gray;
+    font-family: sans-serif;
+    position: relative;
+    left: -520px;
+    
+}
+
+.footer-h {
+    
+     margin-top: 30px;
+    
+}
+
+.footer-links {
+    width: 80vw;
+    display: flex;
+    gap: 120px;
+
+
+}
+
+.footer-ul ul li{
+    list-style: none;
+    line-height: 35px;
+
+}
+
+.footer-ul ul li a {
+    color: gray;
+    font-family: sans-serif;
+    font-size: 13px;
+
+
+}
+
+.p1{
+    color: gray;
+    font-size: 13px;
+    font-family: sans-serif;
+    position: relative;
+    left: -560px;
+
+}
+
+.p2{
+
+    color: gray;
+    font-size: 13px;
+    font-family: sans-serif;
+    position: relative;
+    left: -360px;
+
+    margin-bottom: 40px;
+}
+
+
+/* Media Queries  */
+/* ========== Mobile (phones ≤600px) ========== */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  .container, .section, .hero, .footer, .navbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* ========== Tablet (601px–1024px) ========== */
+@media (max-width: 1024px) and (min-width: 601px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container, .section, .hero, .footer, .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px;
+  }
+
+  img {
+    max-width: 90%;
+    height: auto;
+  }
+}
+
+/* ========== Desktop (default ≥1025px) ========== */
+/* No special query needed — your current CSS is the desktop version */

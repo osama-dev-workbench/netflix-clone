@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <div class="main">
+      <div class="black-overlay"></div>
+      <nav>
+        <span><img src="assets/images/logo.png" alt="logo" width="150" /></span>
+        <div class="button">
+          <button><a href="#">Sign In</a></button>
+        </div>
+      </nav>
+      <div class="hero-section">
+        <h1 style="white-space: pre-line">
+          Unlimited movies,
+           TV shows, and
+           more
+        </h1>
+        <span>Starts at Rs 250. Cancel anytime.</span>
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <div class="get-started">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email Address"
+          />
+
+          <div class="button-hero">
+            <button>
+              <a href="#">Get Started</a>
+              <svg
+                width="25px"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 7L15 12L10 17"
+                  stroke="#000000"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="curve-line">
+        <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg">
+          <!-- Stroke gradient: pink on ends → red in center -->
+          <defs>
+            <linearGradient
+              id="stroke-gradient"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="0%"
+            >
+              <stop offset="0%" stop-color="#e4007c" stop-opacity="0" />
+              <stop offset="25%" stop-color="#e4007c" stop-opacity="1" />
+              <stop offset="50%" stop-color="red" stop-opacity="1" />
+              <stop offset="75%" stop-color="#e4007c" stop-opacity="1" />
+              <stop offset="100%" stop-color="#e4007c" stop-opacity="0" />
+            </linearGradient>
+
+            <!-- Fill gradient under arc -->
+            <radialGradient id="fill-gradient" cx="50%" cy="0%" r="30%">
+              <stop offset="10%" stop-color="#002e63" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="black" stop-opacity="1" />
+            </radialGradient>
+          </defs>
+
+          <!-- Area under arc (≈ 10px tall) -->
+          <path
+            d="M0,20 Q50,15 100,20 L100,29, L0,29 Z"
+            fill="url(#fill-gradient)"
+          />
+
+          <!-- Arc stroke -->
+          <path
+            d="M0,20 Q50,15 100,20"
+            fill="none"
+            stroke="url(#stroke-gradient)"
+            stroke-width="0.3"
+            stroke-linecap="round"
+            stroke-opacity="0.9"
+          />
+        </svg>
+      </div>
+    </div>
+    <div class="trends">
+      <h3>Trending Now</h3>
+      <div class="movie-cards">
+        <div class="card card-1">
+          <span>1</span>
+        </div>
+        <div class="card card-2">
+          <span>2</span>
+        </div>
+        <div class="card card-3">
+          <span>3</span>
+        </div>
+        <div class="card card-4">
+          <span>4</span>
+        </div>
+        <div class="card card-5">
+          <span>5</span>
+        </div>
+
+        <div class="card-button">
+          <button>
+            <svg
+              width="25px"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M10 7L15 12L10 17"
+                stroke="#000000"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="join-us">
+      <h3 class="main-header">More Reasons to Join</h3>
+      <div class="widgets">
+        <div class="widget widget-1">
+          <h3>Enjoy on your TV</h3>
+          <p>
+            Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray
+            players, and more.
+          </p>
+          <div class="icon">
+            <img src="assets/images/TV.png" width="90" alt="" class="TV-icon">
+          </div>
+        </div>
+        <div class="widget widget-2"> 
+           <h3>Download your shows to watch offline</h3>
+          <p>
+            Save your favorites easily and always have something to watch.
+          </p>
+          <div class="icon">
+            <img src="assets/images/download.png" width="90" alt="" class="download-icon">
+
+          </div>
+        </div>
+        <div class="widget-3 widget">
+          <h3>Watch everywhere</h3>
+          </h3>
+          <p>
+            Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.
+          </p>
+          <div class="icon">
+            <img src="assets/images/telescope.png" width="90" alt="" class="telescope-icon">
+          </div>
+
+        </div>
+        <div class="widget-4 widget">
+          <h3>Create profiles for children</h3>
+          <p>
+            Send children on adventures with their favorite characters in a space made just for them—free with your membership.
+          </p>
+          <div class="icon">
+            <img src="assets/images/profile.png" width="80" alt=""class="profile-icon">
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="faq">
+      <h3 class="faq-header">Frequently Asked Questions</h3>
+      <div class="question">
+        <h3> What is Netflix?</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+      <div class="question">
+        <h3> How much does Netflix cost?</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+      <div class="question">
+        <h3> Where can I watch?</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+      <div class="question">
+        <h3> 
+How do I cancel?
+</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+      <div class="question">
+        <h3> What can I watch on Netflix?
+</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+      <div class="question">
+        <h3> Is Netflix good for kids?</h3>
+        <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="40px"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#2d2d2d"/>
+<path d="M12 6V18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 12H18" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </div>
+
+
+
+
+<p class="pfooter">Ready to watch? Enter your email to create or restart your membership.</p>
+      <div class=" getStarted-footer">
+       
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email Address"
+          />
+
+          <div class="button-footer">
+            <button>
+              <a href="#">Get Started</a>
+              <svg
+                width="30"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 7L15 12L10 17"
+                  stroke="#000000"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+    </section>
+    <footer>
+      <div class="footer-h">
+        <a href="#">Questions? Contact Us</a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-ul">
+          <ul>
+         <li><a href="#">FAQ</li> 
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Speed Test</a></li>
+          </ul>
+        </div>
+        <div class="footer-ul">
+          <ul>
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Legal Notices</li>
+          </ul>
+        </div>
+        <div class="footer-ul">
+          <ul>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Ways to Watch</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Only on Netflix</a></li>
+          </ul>
+        </div>
+        <div class="footer-ul">
+          <ul>
+            <li><a href="#">Media Centre</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="p1">
+        Netflix Pakistan
+      </p >
+      <p class="p2">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="">Learn more.</a></p>
+    </footer>
+  </body>
+</html>
